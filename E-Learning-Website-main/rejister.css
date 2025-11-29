@@ -1,0 +1,84 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:url(https://woorise.com/wp-content/uploads/2021/03/Online-event-registration.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+h1{
+font-size: 40px;
+color:rgb(255, 255, 255);
+text-align: center;
+
+
+
+}
+
+table{
+  width:700px;
+  background:transparent;
+  border:2px solid rgb(245, 246, 249, .2);
+  backdrop-filter:blur(8px) ;
+  color:rgb(252, 252, 255);
+  border-radius: 12px;
+  padding:30px 40px;
+
+}
+
+td{
+padding:10px;
+}
+
+label{
+color:#555;
+font-weight:bold;
+}
+
+input[type="text"],input[type="email"],input[type="password"],select,textarea
+{
+width:100%;
+padding:8px;
+border-radius:5px;
+font-size:small;
+box-sizing:border-box;
+
+}
+
+input[type="radio"],input[type="chechbox"]
+{
+margin-right: 5px;
+}
+
+input[type="submit"]
+{
+background-color:rgb(19, 71, 19);
+COLOR:white;
+padding:10px;
+width:100px; 
+border-radius: 5px;
+cursor:pointer ;
+
+}
+
+input[type="submit"]:hover
+{
+background:linear-gradient(rgb(4, 252, 4),#18fd92);
+}
+#successMessage{
+  position: fixed;
+  margin-top: 10px;
+bottom: 0;
+right: 0;
+height: 30px;
+background-color: rgb(23 8 58);
+display: none;
+border-radius: 20px;
+color: rgb(255, 254, 254); 
+font-size: medium;
+padding: 10px;
+padding-top: 18px;
+}

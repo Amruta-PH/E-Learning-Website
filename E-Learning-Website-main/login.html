@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="Stylesheet" href="login.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+  
+<div class="wrapper">
+    <form actions="">
+        <h1>Login</h1>
+
+        <div class="input-box">
+            <input type="text" placeholder="Username" name="Username" required>
+            <i class='bx bx-user'></i>
+         </div>
+
+         <div class="input-box">
+            <input type="password" name="password" placeholder="Password" required>
+            <i class='bx bx-lock-alt'></i>
+         </div>
+
+         <div class="remember">
+            <lable><input type="checkbox">Remember me</lable>
+            <a href="#">Forgot password</a>
+         </div>
+
+         <button type="submit" class="button" id="login">Login</button>
+
+         <div class="Apply">
+            <p>Dont have an account?</p>
+             <button id="applynow">Apply</button>
+         </div>
+
+    </form>
+</div>
+
+</body>
+<script>document.getElementById('login').addEventListener('click' ,function(event){
+
+    event.preventDefault();
+    window.location.href='3.html';
+})
+document.getElementById('applynow').addEventListener('click' ,function(event){
+    event.preventDefault();
+    window.location.href='register.html';
+})
+
+</script>
+</html>

@@ -1,0 +1,35 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form id="registrationForm" onsubmit="handleSubmit(event)">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <button type="submit">Submit</button>
+    </form>
+    
+    <!-- Success Message -->
+    <p id="successMessage" style="color: green; display: none;">Your form has been successfully submitted!</p>
+    
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault(); // Prevent form submission from reloading the page
+            document.getElementById('successMessage').style.display = 'block'; // Show success message
+            document.getElementById('registrationForm').reset(); // Reset the form
+        }
+    </script>
+</body>
+</html>
+

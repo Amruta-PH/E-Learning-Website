@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="Stylesheet" href="rejister.css">
+</head>
+<body>
+    
+
+    <form action="#" method="post" id="registrationForm" onsubmit="handleSubmit(event)">
+        <table>
+          
+            <th colspan="2">
+            <h1>Registration Form</h1>
+            </th>
+           
+            <tr>
+              
+                <td><lable for="fullname">Full Name</lable></td>
+                <td><input type="text" id="fullname" name="fullname" required></td>
+
+            </tr>
+            <tr>
+                <td><lable for="email">Email</lable></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td><lable for="password">Password</lable></td>
+                <td><input type="password" id="password" name="password" required></td>
+            </tr>
+
+            <tr>
+                <td><lable for="Confrim password">Confrim Password</lable></td>
+                <td><input type="password" id="confrim password" name="confrim password"></td>
+            </tr>
+
+            <tr>
+                <td><lable>Gender:</lable></td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <lable for="male">Male</lable>
+
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <lable for="female">Female</lable>
+
+                    <input type="radio" id="other" name="gender" value="other" required>
+                    <lable for="other">other</lable>
+
+                </td>
+            </tr>
+
+            <tr>
+                <td><lable for="Birthdate">Date of Birth</lable></td>
+                <td><input type="date" id="Birthdate" name="Birthdate" required></td>
+            </tr>
+
+          <tr>  <td><lable for="Country">Country</td>
+
+                <td>
+                <select id="country" name="country" required>
+
+                    <option value="">Select a country</option>
+                    <option value="India">India</option>
+                    <option value="uk">Uninted kingdom</option>
+                    <option value="cannada">Cannada</option>
+                    <option value="australia">Australia</option>
+                    <option value="other">other</option>
+                </select>
+                </td>
+          </tr>
+
+          <tr>
+          <td colspan="2" style="text-align: center;">
+            <input type="submit" value="Register" >
+          </td>
+        </tr>
+
+
+        </table>
+       
+    
+    
+
+
+</form>
+<br>
+<p id="successMessage" >Successfully Registered</p>
+</body>
+<script>
+    function handleSubmit(event) {
+        event.preventDefault(); // Prevent form submission from reloading the page
+        document.getElementById('successMessage').style.display = 'block'; // Show success message
+        document.getElementById('registrationForm').reset(); // Reset the form
+    }
+</script>
+</html>
